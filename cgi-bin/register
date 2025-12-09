@@ -1,0 +1,18 @@
+#!/bin/sh
+# TODO Error handling
+echo 'Content-Type: text/plain'
+echo
+# something.html -> something.csv
+CSV=`echo "${HTTP_REFERER}" | awk -F "/" '{
+	F=$NF;
+	sub(/[\?#].*$/, "", F);		# strip ? or # at the end
+	sub(/\.html?/, ".csv", F);	# replace .html with .csv
+	printf F;
+}'`
+# Fix for 'http://host/zerini/'
+[ -z "${CSV}" ] && CSV='register.csv'
+CSV="${DOCUMENT_ROOT}/zerini/${CSV}"
+[ ! -f "${CSV}" ] && echo '"Arrival","Departure","Full Name","Citizenship","Gender","Birthday","Document Type","Document Number"' > "${CSV}"
+head -c "${CONTENT_LENGTH}" >> "${CSV}"
+[ $? -ne 0 ] && echo "ERR ${CSV}" || echo "OK ${CSV}"
+echo "${HTTP_REFERER}" >> "${DOCUMENT_ROOT}/zerini/args.log"

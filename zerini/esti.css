@@ -1,0 +1,41 @@
+body {
+	margin: 0 20px 0 1em;
+	width: 100%;
+	font-family: arial; font-size: 1.1em;
+	background: linear-gradient(#fceabb, #f8d9a0);
+	background-image: url('sand.gif');
+}
+
+a { text-decoration: none; color: #020; }
+button { width: 8em; height: 3em; background-color: #11f; color: #ffe; font-size: 1.15em; border-radius: 9px; }
+h3 { padding: 2em 0 0 0; }
+img.tn { width: 33%; height: 33%; transform: rotate(-15deg); }
+input, select { border-radius: 5px; font-size: 1em; }
+input.date { width: 6em; }
+div.mm { position: relative; }
+input.cci { width: 98%; display: inline-block; }
+a.oflow { position: absolute; top: 30%; right: 2.5%; }
+input.hp { width: 98%; }
+div.hide { display: none; }
+div.show { display: block; }
+nav { font-size: 0.5em; font-weight: normal; }
+#guests { padding-right: 2em; }
+#logo { position: absolute; top: 1em; right: 1em; }
+
+.inputmask::placeholder { color: gray; }
+.ui-autocomplete {
+  max-height: 8em;
+  overflow-y: auto;    /* enable vertical scrollbar */
+  overflow-x: hidden;  /* hide horizontal scrollbar */
+  z-index: 1000;       /* make sure it appears above other elements */
+}
+.container {
+	display: grid;
+	grid-template-columns: auto 1fr;
+}
+.container > div {
+	border-radius: 5px;
+	padding: 5px;
+	background-color: #eee;
+	border: 1px solid #ddd;
+}

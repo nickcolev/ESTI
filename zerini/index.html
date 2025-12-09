@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html><head><title>Zerini</title>
+<meta name="viewport" content="width=device-width,initial-scale=1.1" />
+<link href="esti.css" rel="stylesheet" type="text/css"/>
+<link rel="stylesheet" href="/res/jquery-ui.css"/>
+<script src="/res/jquery-3.7.1.js"></script>
+<script src="/res/jquery-ui.js"></script>
+<script src="/res/jquery.inputmask.min.js"></script>
+<script src="esti.js"></script>
+<link href="/res/fontawesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body onload="esti.init()">
+
+<h1>Reservation</h1>
+
+<form onsubmit="return esti.vfy()">
+	<div>Arrival:<br><input class="date" id="arrival"/></div>
+	<div>Departure:<br/><input class="date" id="departure"/></div>
+
+	<div id="guests">
+	</div>
+
+	<h4>
+		<a class="fa fa-plus-circle" href="javascript:esti.addGuest()" title="Add Guest"></a>
+		<small><a href="javascript:esti.addGuest()">Add Guest</a></small>
+	</h4>
+	<hr/>
+	<p><button>Submit</button></p>
+</form>
+
+<img id="logo" src="logo.png"/>
+
+<pre id="argchk"></pre>
+
+</body></html>
