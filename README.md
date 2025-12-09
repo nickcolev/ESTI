@@ -3,8 +3,9 @@
 2025-11-15
 
 - Message template
+
 	Please complete check-in form here:
-	https://zaharievi.bg/zerini/appartment.html seabreeze.html
+	https://zaharievi.bg/zerini/appartment.html
 
 
 2025-11-09
