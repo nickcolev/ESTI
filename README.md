@@ -4,7 +4,7 @@
 
 - Message template
 
-	Please complete check-in form here:
+	Please complete check-in form here:<br/>
 	https://zaharievi.bg/zerini/appartment.html
 
 
